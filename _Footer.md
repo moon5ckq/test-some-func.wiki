@@ -1,1 +1,1 @@
-© 2017, [Face++|旷视](https://www.faceplusplus.com.cn/) [Megvii](https://megvii.com/)
+© 2017 Megvii, Inc   [Face++|旷视](https://www.faceplusplus.com.cn/)   [Megvii](https://megvii.com/)
