@@ -1,1 +1,1 @@
-copyright Face++|旷视
+copyright © Face++|旷视
