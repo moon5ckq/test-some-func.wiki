@@ -1,1 +1,1 @@
-* Home[/home]
+* [Home](https://github.com/moon5ckq/test-some-func/wiki)
